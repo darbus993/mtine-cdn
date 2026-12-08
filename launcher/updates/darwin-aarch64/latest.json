@@ -1,14 +1,14 @@
 {
-  "version": "1.1.11",
+  "version": "1.1.12",
   "notes": "Обновление лаунчера ML",
-  "pub_date": "2026-12-06T21:58:17.354Z",
+  "pub_date": "2026-12-08T01:29:46.118Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTmFsejVwMmVsbmhMRWJpV1M0T0FQTHoxMGJJaG9BQUdUd3FDRFQ4c2MyTEx0cmJCV2YzekxsS1h3UHN3bzQwY0ZzbGdGcGNGZUVXRllSa3BUSXRVZkpsUWNIeGhwelEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTk0MjE0CWZpbGU6TUwuYXBwLnRhci5negl2ZXJzaW9uOjEuMS4xMQpXNmdzNGpTZi9TbmVCTDR6YmE0eXZuV3poSXNzcXZxVytoMkRjRzFJU1VVVndwOVVRMFcrUi96SWZzK3JJRW5NdCtIZkErSjVMeHc1QW14V3lXa2xCdz09Cg==",
-      "url": "https://mtine.biz/launcher/releases/launcher-v1.1.11/ML_1.1.11_macos-apple.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTmFsejVwMmVsbm8wbjdqN3pxWm5FZGg4RnFtWVdaY0RNU1EvSHhLVDduZDdiTzV0S1FKWFNWRzB0VkJyRkZLTWZESFl5WVF3aDBiZDd1ZG9Ga3pxZHI2TkJ6ekNCQVFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjkzMzU4CWZpbGU6TUwuYXBwLnRhci5negl2ZXJzaW9uOjEuMS4xMgpUODlibjBkZTZFUHlaWTJwd3pURXVrcWx5NngzMTUrNmlobmsyZXQ0RWYwbVBJNzNwUXZoQzZHQmF1OEtrVUgxUlhsb0xxWXNmNEVNTnRUY291MkREZz09Cg==",
+      "url": "https://mtine.biz/launcher/releases/launcher-v1.1.12/ML_1.1.12_macos-apple.app.tar.gz"
     }
   },
   "installers": {
-    "dmg": "https://mtine.biz/launcher/releases/launcher-v1.1.11/ML_1.1.11_macos-apple.dmg"
+    "dmg": "https://mtine.biz/launcher/releases/launcher-v1.1.12/ML_1.1.12_macos-apple.dmg"
   }
 }
