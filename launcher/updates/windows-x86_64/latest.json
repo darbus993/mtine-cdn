@@ -1,14 +1,14 @@
 {
-  "version": "1.1.12",
-  "notes": "Новогоднее оформление и новогодняя косметика: Шапка Деда Мороза (бесплатно), Мини-снеговик, Зимний плащ и Морозный след",
-  "pub_date": "2026-12-08T01:22:37.307Z",
+  "version": "1.1.13",
+  "notes": "Обновление физики плащей и сборки клиента",
+  "pub_date": "2026-12-08T01:58:09.188Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTmFsejVwMmVsbmhmcS8wYUZDVlpxQ0RXaE16RHd3QlUxVHFWcEZQRUdiS0xNSmZqQ3lKdzNyY3ArNFo5Q2FYejZ0aDkyRHBqQXBvL2ZnL3IwQjZXdkJIS0dnbFRSQXdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjkyOTU0CWZpbGU6TUxfMS4xLjEyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjEuMTIKZkh2cy9ZYjJMWG9aL2MrTy9OK2hUb3pNT0ZiU0s5a2Zyc0k0QUFHSmk1WmtmK090U0dzOENLdysvZ2ZHZE1YcndrSXdhVEJidHByODZUNlg4Y0hkQmc9PQo=",
-      "url": "https://mtine.biz/launcher/updates/windows-x86_64/ML_1.1.12_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTmFsejVwMmVsbmhUc1dieG0wdHZ0TEY3Unc3ZTFWbUNXMHlsZW9RbW0xZTlSME42S3FteEhmWVN6U0I3V0pnZSswbHRDRlJwdThiem9laVFYdnZMSVZxZEZBY3k4Tnd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Njk1MDg2CWZpbGU6TUxfMS4xLjEzX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjEuMTMKamVTNWZFckVxRXRTendTMjBzbXo5dCtwYzFaTkJaNnI4SnlPMTRjaGVrVkN4V3JKbnViblU5b0g0RXFpbTdJMHhzRFRpdTdkZjAzb0ltMEJKaFVFQ2c9PQo=",
+      "url": "https://mtine.biz/launcher/updates/windows-x86_64/ML_1.1.13_x64-setup.exe"
     }
   },
   "installers": {
-    "inno": "https://mtine.biz/launcher/updates/windows-x86_64/ML-Setup-1.1.12.exe"
+    "inno": "https://mtine.biz/launcher/updates/windows-x86_64/ML-Setup-1.1.13.exe"
   }
 }
