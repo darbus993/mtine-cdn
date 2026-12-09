@@ -1,14 +1,14 @@
 {
-  "version": "1.1.13",
+  "version": "1.1.14",
   "notes": "Обновление лаунчера ML",
-  "pub_date": "2026-12-08T02:04:46.993Z",
+  "pub_date": "2026-12-09T08:28:58.383Z",
   "platforms": {
     "linux-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTmFsejVwMmVsbnVGaTlGVEFGUm1md3hHa0VTWllSWEc1UURCUjlGb05ocEREUlR0emtGalI3cFZNRnFGbHZGZlE1bG9Fd0N6aFNRQWVWSkp6RGVFQjNGaEZUSVhqekFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Njk1NDU5CWZpbGU6TUxfMS4xLjEzX2FtZDY0LkFwcEltYWdlCXZlcnNpb246MS4xLjEzCms4YVBwTytNc3hEbTM4MnZpOFJJdTFEODloblBEcGZnK01IQ1cyYlZ6NkN5ZElXWVhPRUtsbUl1VUpwOFBtU1dZWWc1UzNyTHBpVTNtb29EemM3T0NnPT0K",
-      "url": "https://mtine.biz/launcher/releases/launcher-v1.1.13/ML_1.1.13_linux-x86_64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTmFsejVwMmVsbmt5ZzN5MGtzL0NFdUF6YXlNcU5hV2crRHRPdlNvV1FlRHNsN1NSWnliaHFVdEtsbTYwYlJSVzhEeUhTRkJ6VG0vWHhiMUZWY25KY3E5K2pBN3VteVFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODA0ODQwCWZpbGU6TUxfMS4xLjE0X2FtZDY0LkFwcEltYWdlCXZlcnNpb246MS4xLjE0CnR5dlRIbzJUdlJoYkwyOGFsK1ZRc2w1bkoxbnVvckE5K3picFJuVmhmOWZ4VVVnK0pIU1RaenlOSm04MEpIc2FEaVk4WVIrQ1FZd1JsaVFwdjRKU0JRPT0K",
+      "url": "https://mtine.biz/launcher/releases/launcher-v1.1.14/ML_1.1.14_linux-x86_64.AppImage"
     }
   },
   "installers": {
-    "deb": "https://mtine.biz/launcher/releases/launcher-v1.1.13/ML_1.1.13_linux-amd64.deb"
+    "deb": "https://mtine.biz/launcher/releases/launcher-v1.1.14/ML_1.1.14_linux-amd64.deb"
   }
 }
