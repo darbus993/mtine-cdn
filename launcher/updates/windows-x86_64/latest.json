@@ -1,14 +1,14 @@
 {
-  "version": "1.1.13",
-  "notes": "Обновление физики плащей и сборки клиента",
-  "pub_date": "2026-12-08T01:58:09.188Z",
+  "version": "1.1.14",
+  "notes": "Обновление лаунчера Mtine",
+  "pub_date": "2026-12-09T08:20:49.771Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTmFsejVwMmVsbmhUc1dieG0wdHZ0TEY3Unc3ZTFWbUNXMHlsZW9RbW0xZTlSME42S3FteEhmWVN6U0I3V0pnZSswbHRDRlJwdThiem9laVFYdnZMSVZxZEZBY3k4Tnd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Njk1MDg2CWZpbGU6TUxfMS4xLjEzX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjEuMTMKamVTNWZFckVxRXRTendTMjBzbXo5dCtwYzFaTkJaNnI4SnlPMTRjaGVrVkN4V3JKbnViblU5b0g0RXFpbTdJMHhzRFRpdTdkZjAzb0ltMEJKaFVFQ2c9PQo=",
-      "url": "https://mtine.biz/launcher/updates/windows-x86_64/ML_1.1.13_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTmFsejVwMmVsbnFISXAwb1JJenVCR1RGdGExemY0YjJ1dUJQZWVIN0FaWTVtQmE3alR6d09TYTVZM1VFS3M3ZWVnUlZMdkMrMTQyM3o1YmRFZWszS2VmVFlKR0JBMFE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODA0NDMxCWZpbGU6TUxfMS4xLjE0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjEuMTQKZXhwdnJhay91UDgxNmU2d2JqYmRIK2lzSGRFandFcFhiZTMwbVdFa0ZSemVZZERYalRGVGtPbmtSSzRCLzFrYWozeGpJSzVBSllMUExyMVJKNlZYQXc9PQo=",
+      "url": "https://mtine.biz/launcher/updates/windows-x86_64/ML_1.1.14_x64-setup.exe"
     }
   },
   "installers": {
-    "inno": "https://mtine.biz/launcher/updates/windows-x86_64/ML-Setup-1.1.13.exe"
+    "inno": "https://mtine.biz/launcher/updates/windows-x86_64/ML-Setup-1.1.14.exe"
   }
 }
