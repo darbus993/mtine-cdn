@@ -1,14 +1,14 @@
 {
-  "version": "1.1.16",
+  "version": "1.1.17",
   "notes": "Обновление лаунчера Mtine",
-  "pub_date": "2026-12-10T09:09:11.258Z",
+  "pub_date": "2026-12-12T11:05:03.730Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTmFsejVwMmVsbmc5cXdSUmVSbUVSNUNGZWZFVVNWbkhTMkplclpydHVTTXduWWZEdTR5ZEtOTTBVdGRkRTFXallCUnB2NmQ4SXgxejFuZXB5cjBBMUhOTnVDRUlURXdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODkzNzMxCWZpbGU6TUxfMS4xLjE2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjEuMTYKdmJnQTBWZkRwaHAyNnY2M1kzbC9KVjZCRTF6bHdoSDFzdktaWThJaE5qS0d4SS9DSzVMOEZTM05KUUdaOWhveG03WFhJRWRiK2gzbmlCdWcrODVnQ1E9PQo=",
-      "url": "https://mtine.biz/launcher/updates/windows-x86_64/ML_1.1.16_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTmFsejVwMmVsbmhFTjBUTk5sUStFaStqQnJaVXkrdW5LNUFlQnVDNkZVL3U1T3YzcHVIMkVHeSsvQnJ6bXlyUFlycmh0Z0pNbW8xNFJiMGtiVVNhWm4yMFBZQ09hWFF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDczNTAxCWZpbGU6TUxfMS4xLjE3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjEuMTcKd3FSOVJQRWJ6ZElxS09ZZjFMNENqN01zbkx4R1VPdUNReDVSVUtQNWdzcGhVS3NnTDF2VXk1dEZtaG9MNWJoYUdOWWppT24zcGNvZ0VXZjBnVnd2QXc9PQo=",
+      "url": "https://mtine.biz/launcher/updates/windows-x86_64/ML_1.1.17_x64-setup.exe"
     }
   },
   "installers": {
-    "inno": "https://mtine.biz/launcher/updates/windows-x86_64/ML-Setup-1.1.16.exe"
+    "inno": "https://mtine.biz/launcher/updates/windows-x86_64/ML-Setup-1.1.17.exe"
   }
 }
