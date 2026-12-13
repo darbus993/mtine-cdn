@@ -1,14 +1,14 @@
 {
-  "version": "1.1.17",
+  "version": "1.1.18",
   "notes": "Обновление лаунчера ML",
-  "pub_date": "2026-12-12T11:13:38.062Z",
+  "pub_date": "2026-12-13T10:19:18.952Z",
   "platforms": {
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTmFsejVwMmVsbnJXU2ZSa3JzSkpIVGl4N2drbVlkUlBjbmJmanJuRFBGMFdPcVlZSWFDc2xHTHd2TWdCYkxtTTZTQjVES1ZQZXhXc0J3YWlnc2pXYmN6Y1hnSzlKSHdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDczODYxCWZpbGU6TUwuYXBwLnRhci5negl2ZXJzaW9uOjEuMS4xNwpuWnZOcTZDZzlmZ0lNbG10NytxYWcvZjMyMjBEaXA1UkFuMVd4c2dTWGhSSzhaN1ZBWmF4bWJmMjBZZWV3cWN4UXQ4VXZ2UHhhSVFkYXRTVWFhclBDUT09Cg==",
-      "url": "https://mtine.biz/launcher/releases/launcher-v1.1.17/ML_1.1.17_macos-intel.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTmFsejVwMmVsbmdFOThnVm5RbFM2WHB1aElXaVBFTzBpMU0zaitGejZTNEM4QVRYV0EzR3JjNVFDREU0bkVvNCtYQ3pZNkl2c2d5YUxVN2c1TkJZQ09BcURGamJ1L0FRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTU2OTM2CWZpbGU6TUwuYXBwLnRhci5negl2ZXJzaW9uOjEuMS4xOAo0angzQ3gzS21xN21iZFN4NW9VcEordld6SHJwSUtBcTFPeGlpRUR0QmpPZHdqdWh5S29FRUhxTXdJa2M1WnB2UThhYWtBZFJoY3VBSHZiV0huaHZDZz09Cg==",
+      "url": "https://mtine.biz/launcher/releases/launcher-v1.1.18/ML_1.1.18_macos-intel.app.tar.gz"
     }
   },
   "installers": {
-    "dmg": "https://mtine.biz/launcher/releases/launcher-v1.1.17/ML_1.1.17_macos-intel.dmg"
+    "dmg": "https://mtine.biz/launcher/releases/launcher-v1.1.18/ML_1.1.18_macos-intel.dmg"
   }
 }
