@@ -1,14 +1,14 @@
 {
-  "version": "1.1.18",
-  "notes": "Исправлена ошибка «Нет связи с сервером Mtine» при входе и регистрации",
-  "pub_date": "2026-12-13T09:49:29.897Z",
+  "version": "1.1.19",
+  "notes": "Обновление лаунчера Mtine",
+  "pub_date": "2026-12-20T11:13:25.490Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTmFsejVwMmVsbmpES0ZGUHRPLzM3OVFhbUp4R2F3ZTVTREhWd011dFVEQWNWT3ZPdU9zMG9pd1VrQVRHNEo4eFJ2S1dpS2E0SHZBQzhPaVM2b3k4TzZ3SjZHcndRVndnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTU1MzY3CWZpbGU6TUxfMS4xLjE4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjEuMTgKVkNJbHF0emczeFo1RkQyRW8yci9UWlJlUlVlNjExdDk3Y3ErNGZSdVliZUdGaG9sNGlBT2MxNWZKMWxDNmVXeHNQTVVPUktqbWVveGlkeVdHVUdDQnc9PQo=",
-      "url": "https://mtine.biz/launcher/updates/windows-x86_64/ML_1.1.18_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTmFsejVwMmVsbmlia2VoL0Q4VUFMTVRyYlluR0hxNDZVRW8zYzlVQ2pTWXRvVmZrQWhyYlRlazB6TnZ6WmdFak5mR1lWR0FMekRNRnc0WDhGQXJPeE43NzdWOGtiandFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzY1MjAzCWZpbGU6TUxfMS4xLjE5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjEuMTkKVmZwQzlEUDh2QzlFQmhhcE92RFZaak9tNUd1ZW95RnNSYlVCWC9Kb3BDMHVlbm12WUJjS1hxZjJXMHdSZlNCTXI5eW5CR3d5eHZqLzBmKzZiajF5QXc9PQo=",
+      "url": "https://mtine.biz/launcher/updates/windows-x86_64/ML_1.1.19_x64-setup.exe"
     }
   },
   "installers": {
-    "inno": "https://mtine.biz/launcher/updates/windows-x86_64/ML-Setup-1.1.18.exe"
+    "inno": "https://mtine.biz/launcher/updates/windows-x86_64/ML-Setup-1.1.19.exe"
   }
 }
