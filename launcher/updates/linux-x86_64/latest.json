@@ -1,14 +1,14 @@
 {
-  "version": "1.1.20",
-  "notes": "Обновление лаунчера ML",
-  "pub_date": "2026-12-20T19:48:34.763Z",
+  "version": "1.1.21",
+  "notes": "Обновление лаунчера DeepLock",
+  "pub_date": "2026-12-26T10:51:13.104Z",
   "platforms": {
     "linux-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTmFsejVwMmVsbmt6elkvenk0bEthWGZBTWxqVmk3S09XVUNnQnVqM3YzS3lxckgrclliOUNZK1dJS1JHQUtVcGtNNzZOeWdxb3lEdWlqbVVycjNpR3R0Y1FTSFdDRVFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Nzk2MDg3CWZpbGU6TUxfMS4xLjIwX2FtZDY0LkFwcEltYWdlCXZlcnNpb246MS4xLjIwCkRCaU1xSzIzQUxDcHlYcERvMm1tcWFndDNkdnRBV29BNHgvM2RaYmJSWlV1bTZjQlpQTlViZm5aWXNwY3VUMTJFVUs5NEljVGxERnFmbDlFbHkxM0NnPT0K",
-      "url": "https://mtine.biz/launcher/releases/launcher-v1.1.20/ML_1.1.20_linux-x86_64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTmFsejVwMmVsbnNIajdzSGxleVhBU0tLT0E3OTdLVVdBN1ozNUVSZDdDVXVsN3VqdEdFOCthRlZKSEQ1ZktsVGpnOFhkU1FSenY2YWcxTHhZc0QzQiszNVRkL0ZFNndvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjgxOTc2CWZpbGU6TUxfMS4xLjIxX2FtZDY0LkFwcEltYWdlCXZlcnNpb246MS4xLjIxCjZMRUdBMXFmZkFiYmkvek1GK1BwWUk2ejc1S2lmSDBIeUxMUVF0alZKUm5ZelBPQ2VUYnlCaFhFLytTUllUVGl5RjBFTTRqMXlpQm1iWVRuK2Q5R0FnPT0K",
+      "url": "https://mtine.biz/launcher/releases/launcher-v1.1.21/ML_1.1.21_linux-x86_64.AppImage"
     }
   },
   "installers": {
-    "deb": "https://mtine.biz/launcher/releases/launcher-v1.1.20/ML_1.1.20_linux-amd64.deb"
+    "deb": "https://mtine.biz/launcher/releases/launcher-v1.1.21/ML_1.1.21_linux-amd64.deb"
   }
 }

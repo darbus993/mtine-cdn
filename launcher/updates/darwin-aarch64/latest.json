@@ -1,14 +1,14 @@
 {
-  "version": "1.1.20",
-  "notes": "Обновление лаунчера ML",
-  "pub_date": "2026-12-20T19:48:34.761Z",
+  "version": "1.1.21",
+  "notes": "Обновление лаунчера DeepLock",
+  "pub_date": "2026-12-26T10:51:13.102Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTmFsejVwMmVsbm5KL1RxV3hKcWttd09LQmdyUEFFY3l0RUlUa1p3b0hra2I1TWRzeEc5b3R6RXN1WGZHcUxPLzRMcG9RdnlqU3Q2YkVDU2dWV1JFRUt2SHNiVEpYb3dzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Nzk2MDQyCWZpbGU6TUwuYXBwLnRhci5negl2ZXJzaW9uOjEuMS4yMAppdlNCNVFEek5uREwwZW1OK2tpcEg5SmhOMWozeCsyekZOaUlVdEVDMGs5V2xtNlNHeGtaYmJLMDl3cGRzbHpCS3VRS2dUMHdJYVhVZnhTM0VXVHNEZz09Cg==",
-      "url": "https://mtine.biz/launcher/releases/launcher-v1.1.20/ML_1.1.20_macos-apple.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTmFsejVwMmVsbm81YTNDSHV4WUhkUGJRcENlVXRDMmpZU3d1QWs3alZCNG43bjBxRUV1SnhRZkx3bXpkcXQycUlrTTJIdGxCODg4RlZIdkxzbVlTdis3STJzL3h4N3dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjgyMTk4CWZpbGU6TUwuYXBwLnRhci5negl2ZXJzaW9uOjEuMS4yMQoyNlk4dnJ3MEUvRE5JT21kb1B0ZDZHKzl4RWVnSkd4NFF0dmVuNitDNUVKdmdjZUExRmkwbmVscENPczlNSUhoU0lPQ2xQTXlYbFRDbVN0MVVjenpDQT09Cg==",
+      "url": "https://mtine.biz/launcher/releases/launcher-v1.1.21/ML_1.1.21_macos-apple.app.tar.gz"
     }
   },
   "installers": {
-    "dmg": "https://mtine.biz/launcher/releases/launcher-v1.1.20/ML_1.1.20_macos-apple.dmg"
+    "dmg": "https://mtine.biz/launcher/releases/launcher-v1.1.21/ML_1.1.21_macos-apple.dmg"
   }
 }
