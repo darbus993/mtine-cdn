@@ -1,14 +1,14 @@
 {
-  "version": "1.1.21",
-  "notes": "Обновление лаунчера DeepLock",
-  "pub_date": "2026-12-26T10:40:51.154Z",
+  "version": "1.1.22",
+  "notes": "Автоподбор совместимых версий модов с Modrinth под сборку DeepLock (учитывает Sodium 0.9.2, Fabric Loader и конфликты — больше никаких ошибок при установке More Culling, Sodium Extra, Reese's Sodium Options и др.);Добавлена кнопка «Подобрать версию» (и «Подобрать версии для всех») в блоке конфликтов сборок — чинит уже установленные несовместимые моды в один клик",
+  "pub_date": "2026-12-27T22:14:19.112Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTmFsejVwMmVsbm5HQno0bEMxem1HcEU5VFBaeU5VVm9oWGRxZXBUMjJKaXVwSGZMQUp4a3dpTk9hSHE2amY1YnBQZVF1VVFGUXJCQllhaFdMcDFRRVhwcVR3YW8zVlFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjgxNjQ5CWZpbGU6TUxfMS4xLjIxX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjEuMjEKUit1a2tYMDh2QU1iNTdoMlJ4Zy90cHZVb2c3aUxDZ01pRlNJRmlOMGlmYldDeGZrcXhkdnVmT3NpVGFHZnN0aEZqdEhRTUJHempNd0lWMCtFUVVnQmc9PQo=",
-      "url": "https://mtine.biz/launcher/updates/windows-x86_64/ML_1.1.21_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTmFsejVwMmVsbnVZTm5FR0hWdlBxUE1hVytWWkh3bURrblhFKzEzZkxQZDV4Ymw2NjFERTFGU3hOUkh0aVppT2luNzhNUEJwQXhWRUxjSTRuTUdpMG9DcW1VYmd3V1FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDA5NjU2CWZpbGU6TUxfMS4xLjIyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjEuMjIKeE5ZOFdYTVdkMzBYNm83QlU4a3pCRlN0djlQcE5raE55c3BHcmtIaVpjWUczc0RvWHFuekdkRk80VFdLcUtVdTVhZlhETDdzZTYxKys0Tm45KytTQmc9PQo=",
+      "url": "https://mtine.biz/launcher/updates/windows-x86_64/ML_1.1.22_x64-setup.exe"
     }
   },
   "installers": {
-    "inno": "https://mtine.biz/launcher/updates/windows-x86_64/ML-Setup-1.1.21.exe"
+    "inno": "https://mtine.biz/launcher/updates/windows-x86_64/ML-Setup-1.1.22.exe"
   }
 }
