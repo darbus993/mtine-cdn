@@ -96,7 +96,7 @@ jobs:
       - name: Сборка и подпись
         working-directory: src/launcher
         env:
-          VITE_API_BASE_URL: https://mtine.xyz
+          VITE_API_BASE_URL: https://mtine.biz
           TAURI_SIGNING_PRIVATE_KEY: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY }}
           TAURI_SIGNING_PRIVATE_KEY_PASSWORD: ''
         run: >
@@ -116,7 +116,7 @@ jobs:
   publish:
     name: Публикация обновления
     needs: build
-    if: github.repository == 'darbus993/mtine-cdn'
+    if: ${{ github.repository == 'darbus993/mtine-cdn' && !cancelled() && (needs.build.result == 'success' || needs.build.result == 'failure') }}
     runs-on: ubuntu-latest
     # Релиз и latest.json пишутся в этот же репозиторий — хватает встроенного токена.
     permissions:
