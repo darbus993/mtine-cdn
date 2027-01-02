@@ -1,14 +1,14 @@
 {
-  "version": "1.1.25",
+  "version": "1.1.26",
   "notes": "Обновление лаунчера DeepLock",
-  "pub_date": "2027-01-02T04:20:58.082Z",
+  "pub_date": "2027-01-02T05:39:10.215Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTmFsejVwMmVsbnR3WXJudktqZzhUTDZsK2kxZFpZY1paVTBsMkIrRkdoREx1U2lFVXQ4YVJEQUhMQWdWVmZpVE9IU05kVXlCSFdWaExqekZQRTE1cHNEVmNCYnE1TndFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODYzNjU2CWZpbGU6TUxfMS4xLjI1X3g2NC1zZXR1cC5leGUKc2FyaGlyUGFGUVRxazlKQ0ZySlkrZ3J5U2lCRWZVdUszVGVsMSs0dlNRaVc4ZlRldHV2bDE2WWlpNHc2Y1kwVXpTMlhVVDQyZ3BiZnRtd2VhdW12QVE9PQo=",
-      "url": "https://mtine.biz/launcher/updates/windows-x86_64/ML_1.1.25_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTmFsejVwMmVsbnYyVzVoSE9wcS9rUDBoNVljS3J4d1BzSGcxSlB1RVUvZXlvMjFqcVlhdkFaMWEzT3pBNzhzajVBZmlKdTVsYjNVUnFzakVqeHhBUzVMenc1ODhIbEFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODY4MzQ4CWZpbGU6TUxfMS4xLjI2X3g2NC1zZXR1cC5leGUKRVlRTnlScHRZWENva3BuSGpLYVV6RUgxby8weXB2dHJZd3pmVVg3QWpFTFpEK2ZaeHFCYldVOC9NVkJSWGcwWCtwaUhtcTRFdHN6WDkwQm5EMjBNREE9PQo=",
+      "url": "https://mtine.biz/launcher/updates/windows-x86_64/ML_1.1.26_x64-setup.exe"
     }
   },
   "installers": {
-    "inno": "https://mtine.biz/launcher/updates/windows-x86_64/ML-Setup-1.1.25.exe"
+    "inno": "https://mtine.biz/launcher/updates/windows-x86_64/ML-Setup-1.1.26.exe"
   }
 }
