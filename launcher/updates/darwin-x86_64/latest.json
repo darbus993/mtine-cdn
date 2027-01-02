@@ -1,14 +1,14 @@
 {
-  "version": "1.1.26",
+  "version": "1.1.27",
   "notes": "Обновление лаунчера DeepLock",
-  "pub_date": "2027-01-02T05:42:21.460Z",
+  "pub_date": "2027-01-02T20:40:22.097Z",
   "platforms": {
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTmFsejVwMmVsbmdZY0NJN0NWRTBSUy9OL0hSeS80RjdXMUNsMCtqTEdsbUZ5Z0dYenJVWWx2c3FFdDVIUWxDSnVEbkNHUmNadWZLNFIyODgzRXRvQW8vTlNSVXZxQ3c0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODY4Mzc3CWZpbGU6TUwuYXBwLnRhci5negl2ZXJzaW9uOjEuMS4yNgpGOUFRQm80RWpQV1JnZTJ5bGNpZ2hiaVFUK283NWpzcW9oRUdwZi9LYTFCMWlmRXFnYkJzSlJBUE1NUjdRdHVtQVlEWjlkeHFxTkg0dVQwUzF1YU9Bdz09Cg==",
-      "url": "https://mtine.biz/launcher/releases/launcher-v1.1.26/ML_1.1.26_macos-intel.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTmFsejVwMmVsbnJIdkl6NmQ5K1lWcWRRSDMrK2JGMWVrOFNqQ3N6L3BweFlKYU9EUGxZT3pzNVRJMngwbTdjdkhwREh0Z282bGwyWCsyd05Md3JuQUhDdmV5SkpHQ0FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4OTIyMzY5CWZpbGU6TUwuYXBwLnRhci5negl2ZXJzaW9uOjEuMS4yNwo0QXpqMGM4a29RajFkK0hveXozdUFWYXZiRUp6UkRiUjRwai9GbHN5WW9iUGhET0c3Mm9idkpxa09XVEhueEJ2Y3dCdU5IdUJDcVFsVk1UKzNvSmJCUT09Cg==",
+      "url": "https://mtine.biz/launcher/releases/launcher-v1.1.27/ML_1.1.27_macos-intel.app.tar.gz"
     }
   },
   "installers": {
-    "dmg": "https://mtine.biz/launcher/releases/launcher-v1.1.26/ML_1.1.26_macos-intel.dmg"
+    "dmg": "https://mtine.biz/launcher/releases/launcher-v1.1.27/ML_1.1.27_macos-intel.dmg"
   }
 }
